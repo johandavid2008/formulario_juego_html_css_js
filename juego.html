@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUEGO</title>
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body>
+
+    <h1>Juego MASTERDOTS</h1>
+
+    <h2>Jugador: <span id="nickJugador"></span></h2>
+
+    <!-- tablero -->
+    <div id="tablero"></div>
+
+    <!-- fichas -->
+    <div id="fichas">
+        <div class="ficha" draggable="true" id="ficha_1">A</div>
+        <div class="ficha" draggable="true" id="ficha_2">B</div>
+        <div class="ficha" draggable="true" id="ficha_3">C</div>
+    </div>
+
+    <!-- boton -->
+    <button id="reiniciar">Reiniciar</button>
+
+    <script src="./js/datosUsuario.js"></script>
+    <script src="./js/juego.js"></script>
+
+</body>
+</html>
