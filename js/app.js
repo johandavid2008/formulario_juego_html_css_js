@@ -2,7 +2,7 @@
 document.addEventListener('DOMContentLoaded', function(){
 // Inicializacion de var, objetos, DOM
 const nickInput=document.getElementById("name");
-const tamanoInput=document.getElementById("tamano");
+const dificultadInput=document.getElementById("dificultad");
 const formInput=document.getElementById("formEntrada");
 const error=document.getElementById("error");
 
@@ -23,13 +23,13 @@ function comprobarForm(event){
         event.preventDefault();
         error.innerText="El campo de de nick no puede comenzar por un numero";
         return false;
-    }else if(tamanoInput.value==""){
-        console.log("No se a seleccionado tamaño de panel");
-        tamanoInput.focus();
+    }else if(dificultadInput.value==""){
+        console.log("No se a seleccionado la dificultad del juego");
+        dificultadInput.focus();
         event.preventDefault();
         return false;
     }
-    datosUsuario(nickInput, tamanoInput);
+    datosUsuario(nickInput, dificultadInput);
     return true;
 }
 

@@ -15,17 +15,36 @@
 
     <h2>Jugador: <span id="nickJugador"></span></h2>
 
-    <!-- tablero -->
-    <div id="tablero"></div>
+    <h3>Dificultad: <span id="nivel"></span></h3>
 
-    <!-- fichas -->
-    <div id="fichas">
-        <div class="ficha" draggable="true" id="ficha_1">A</div>
-        <div class="ficha" draggable="true" id="ficha_2">B</div>
-        <div class="ficha" draggable="true" id="ficha_3">C</div>
+    <div id="marcador">
+
+    <div class="score azul">
+        Jugador 1 🔵 : <span id="puntosAzul">0</span>
     </div>
 
-    <!-- boton -->
+    <div class="score rojo">
+        Jugador 2 🔴 : <span id="puntosRojo">0</span>
+    </div>
+
+</div>
+
+<h3 id="ganador"></h3>
+
+    <div id="contenedorJuego">
+
+        <div id="esquina"></div>
+
+        <div id="ejeSuperior"></div>
+
+        <div id="ejeIzquierdo"></div>
+
+        <div id="tablero"></div>
+
+    </div>
+
+    <div id="fichas"></div>
+
     <button id="reiniciar">Reiniciar</button>
 
     <script src="./js/datosUsuario.js"></script>

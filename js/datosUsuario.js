@@ -1,34 +1,38 @@
 
 var nick;
-var tamano;
-var email;
+var dificultad;
 var geolocalizacionTxt;
 /** 
  * Guarda los datos del formulario en sessionStorage
  * @param {HTMLElement} nick - Input del nick
- * @param {HTMLElement} tamano - Input del tamaño
- * @param {HTMLElement} email - Input del email
+ * @param {HTMLElement} dificultad - Input del dificultad
  */
-function datosUsuario(nick, tamano, email) {
+function datosUsuario(nick, dificultad) {
     sessionStorage.setItem('nick', nick.value);
-    sessionStorage.setItem('tamano', tamano.value);
-    sessionStorage.setItem('email', email.value);
+    sessionStorage.setItem('dificultad', dificultad.value);
     sessionStorage.setItem('geolocalizacionTxt', geolocalizacionTxt); // ← también tenías un bug aquí (getItem en vez de setItem)
 }
 
 function getDatosUsuario(){
     nick = sessionStorage.getItem('nick');
-    tamano = sessionStorage.getItem('tamano');
-    email = sessionStorage.getItem('email');
+    dificultad = sessionStorage.getItem('dificultad');
 }
+
 function comprobacionDatosUsuario(){
-    if(nick==null){
-        sessionStorage.setItem('error','No se ha rellenado correctamente el formulario')
+
+    if(nick == null || dificultad == null){
+
+        sessionStorage.setItem(
+            'error',
+            'No se ha rellenado correctamente el formulario'
+        );
+
         return false;
     }
-    return true;
 
+    return true;
 }
+
 function datoGeolocalizacion(){
     if(!navigator.geolocation){
         geolocalizacionTxt="El navegador no es compatible con API Geolocation";
